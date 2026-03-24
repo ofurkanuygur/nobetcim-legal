@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destek — NöbetçiM</title>
+  <style>
+    :root {
+      --bg: #111220;
+      --surface: #1d1f2c;
+      --primary: #46f1c5;
+      --on-surface: #e1e1f4;
+      --on-surface-variant: #bacac2;
+      --outline: #85948d;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--on-surface);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+    .back {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--primary); text-decoration: none;
+      font-size: 14px; font-weight: 600; padding: 24px 0;
+    }
+    h1 { font-family: 'Manrope', sans-serif; font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    h2 { font-family: 'Manrope', sans-serif; font-size: 18px; font-weight: 700; margin: 32px 0 12px; color: var(--primary); }
+    p { color: var(--on-surface-variant); font-size: 15px; margin-bottom: 12px; }
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 24px;
+      margin: 16px 0;
+    }
+    .card h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .card p { margin-bottom: 0; }
+    .card a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    .faq { margin: 24px 0; }
+    .faq details {
+      background: var(--surface);
+      border-radius: 12px;
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+    .faq summary {
+      padding: 16px 20px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .faq summary:hover { background: rgba(70, 241, 197, 0.05); }
+    .faq details[open] summary { border-bottom: 1px solid rgba(59, 74, 68, 0.2); }
+    .faq .answer { padding: 16px 20px; color: var(--on-surface-variant); font-size: 14px; }
+    footer {
+      text-align: center; padding: 48px 0 32px;
+      color: var(--outline); font-size: 11px;
+      letter-spacing: 1px; text-transform: uppercase;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f5f7; --surface: #fff; --on-surface: #1a1a2e;
+        --on-surface-variant: #6b6b7b; --outline: #9b9bab;
+      }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back">← Ana Sayfa</a>
+    <h1>Destek ve Yardım</h1>
+    <p>NöbetçiM hakkında sorularınız mı var? Size yardımcı olmaktan mutluluk duyarız.</p>
+
+    <div class="card">
+      <h3>E-posta ile İletişim</h3>
+      <p><a href="mailto:destek@nobetcim.com">destek@nobetcim.com</a></p>
+    </div>
+
+    <h2>Sık Sorulan Sorular</h2>
+    <div class="faq">
+      <details>
+        <summary>Nasıl grup oluşturabilirim?</summary>
+        <div class="answer">Uygulamaya giriş yaptıktan sonra "Grup Oluştur" seçeneğini kullanarak yeni bir nöbet grubu başlatabilirsiniz. Grup adı ve departman bilgisi girerek grubu oluşturabilirsiniz. Otomatik oluşturulan davet kodunu meslektaşlarınızla paylaşarak onları grubunuza davet edebilirsiniz.</div>
+      </details>
+      <details>
+        <summary>Davet koduyla gruba nasıl katılırım?</summary>
+        <div class="answer">Giriş yaptıktan sonra "Gruba Katıl" seçeneğini kullanın ve koordinatörünüzden aldığınız 6 haneli davet kodunu girin.</div>
+      </details>
+      <details>
+        <summary>Nöbet takası nasıl yapılır?</summary>
+        <div class="answer">Takas ekranından yeni bir takas talebi oluşturabilirsiniz. Takas yapmak istediğiniz meslektaşınızı seçin, tarihleri belirleyin ve nedeninizi yazın. Talep onay sürecinden geçtikten sonra takas gerçekleşir.</div>
+      </details>
+      <details>
+        <summary>Müsaitlik bilgimi nasıl girerim?</summary>
+        <div class="answer">Müsaitlik ekranından takvim üzerinde günlere tıklayarak "Müsait", "Müsait Değil" veya "İstemem" durumlarından birini seçin. Deadline tarihinden önce müsaitliğinizi kaydetmeyi unutmayın.</div>
+      </details>
+      <details>
+        <summary>Adalet puanı nasıl hesaplanır?</summary>
+        <div class="answer">Adalet puanı, nöbetlerin doktorlar arasında ne kadar eşit dağıldığını ölçer. Toplam nöbet sayısı (%60), hafta sonu nöbetleri (%25) ve cuma nöbetleri (%15) ağırlıklı olarak hesaplanır. 100 puan mükemmel adaleti ifade eder.</div>
+      </details>
+      <details>
+        <summary>Hesabımı nasıl silebilirim?</summary>
+        <div class="answer">Profil ekranından "Hesabımı Sil" seçeneğini kullanarak hesabınızı kalıcı olarak silebilirsiniz. Bu işlem geri alınamaz ve tüm verileriniz silinir.</div>
+      </details>
+    </div>
+
+    <h2>Hesap Silme Talebi</h2>
+    <p>Uygulama içinden hesabınızı silemiyorsanız, <a href="mailto:destek@nobetcim.com" style="color: var(--primary);">destek@nobetcim.com</a> adresine e-posta göndererek hesap silme talebinde bulunabilirsiniz. Talebiniz 48 saat içinde işleme alınacaktır.</p>
+
+    <footer>NöbetçiM &copy; 2026</footer>
+  </div>
+</body>
+</html>

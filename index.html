@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NöbetçiM — Nöbet Yönetim Sistemi</title>
+  <style>
+    :root {
+      --bg: #111220;
+      --surface: #1d1f2c;
+      --surface-high: #272937;
+      --primary: #46f1c5;
+      --primary-dim: #00d4aa;
+      --on-surface: #e1e1f4;
+      --on-surface-variant: #bacac2;
+      --outline: #85948d;
+      --error: #ffb4ab;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--on-surface);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+    header {
+      padding: 48px 0 32px;
+      text-align: center;
+      border-bottom: 1px solid rgba(59, 74, 68, 0.2);
+    }
+    .logo {
+      width: 80px; height: 80px;
+      background: linear-gradient(135deg, #55fcd0, #00d4aa);
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 36px;
+    }
+    h1 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: var(--on-surface-variant);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    nav {
+      padding: 32px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 24px;
+      background: var(--surface);
+      border-radius: 16px;
+      color: var(--on-surface);
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: var(--surface-high); }
+    nav a .icon {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    nav a .icon.primary { background: rgba(70, 241, 197, 0.1); }
+    nav a .icon.secondary { background: rgba(174, 198, 255, 0.1); }
+    nav a .icon.tertiary { background: rgba(222, 209, 255, 0.1); }
+    nav a .label { font-weight: 600; font-size: 15px; }
+    nav a .desc { font-size: 12px; color: var(--on-surface-variant); }
+    nav a .chevron { margin-left: auto; color: var(--outline); }
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      color: var(--outline);
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-top: 1px solid rgba(59, 74, 68, 0.2);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f5f7;
+        --surface: #ffffff;
+        --surface-high: #f0f0f2;
+        --on-surface: #1a1a2e;
+        --on-surface-variant: #6b6b7b;
+        --outline: #9b9bab;
+      }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">📋</div>
+      <h1>NöbetçiM</h1>
+      <p class="subtitle">Doktor Nöbet Yönetim Sistemi</p>
+    </header>
+    <nav>
+      <a href="privacy.html">
+        <div class="icon primary">🔒</div>
+        <div>
+          <div class="label">Gizlilik Politikası</div>
+          <div class="desc">Kişisel verilerin korunması ve KVKK</div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+      <a href="terms.html">
+        <div class="icon secondary">📄</div>
+        <div>
+          <div class="label">Kullanım Koşulları</div>
+          <div class="desc">Hizmet şartları ve sorumluluklar</div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+      <a href="support.html">
+        <div class="icon tertiary">💬</div>
+        <div>
+          <div class="label">Destek</div>
+          <div class="desc">Yardım ve iletişim</div>
+        </div>
+        <span class="chevron">›</span>
+      </a>
+    </nav>
+    <footer>NöbetçiM &copy; 2026 — Clinical Prism</footer>
+  </div>
+</body>
+</html>
